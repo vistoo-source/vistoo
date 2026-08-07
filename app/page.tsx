@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Showcase from "@/components/Showcase";
 import Faq from "@/components/Faq";
 import ContactForm from "@/components/ContactForm";
@@ -5,7 +6,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import RecentArticles from "@/components/RecentArticles";
 import DarkHero from "@/components/DarkHero";
 
-export const revalidate = 300;
+export const revalidate = 3600;
 
 export default function Home() {
   return (
@@ -40,11 +41,11 @@ export default function Home() {
         </div>
       </section>
       
-      <section className="features" id="funcionalidades">
+      <section className="features" id="funcionalidades" aria-labelledby="h2-features">
         <div className="container">
           <div className="section-head">
             <span className="kicker">Funcionalidades</span>
-            <h2 className="h2">Tudo o que uma clínica precisa,<br/>num só site.</h2>
+            <h2 className="h2" id="h2-features">Tudo o que uma clínica precisa,<br/>num só site.</h2>
             <p className="section-sub">Componentes pensados para o sector da estética — desde o primeiro clique até à marcação confirmada.</p>
           </div>
           <div className="feat-bento">
@@ -137,12 +138,12 @@ export default function Home() {
         </div>
       </section>
       
-      <section className="process" id="processo">
+      <section className="process" id="processo" aria-labelledby="h2-processo">
         <div className="container">
           <div className="proc-header">
             <div className="proc-header__left">
               <span className="kicker kicker--on-dark">Processo</span>
-              <h2 className="h2 proc-header__h2">Do briefing ao lançamento<br/>em 14 dias.</h2>
+              <h2 className="h2 proc-header__h2" id="h2-processo">Do briefing ao lançamento<br/>em 14 dias.</h2>
               <p className="proc-header__sub">Quatro etapas, totalmente remotas. Sabe sempre em que dia está e o que vem a seguir.</p>
             </div>
             <div className="proc-meta">
@@ -219,11 +220,11 @@ export default function Home() {
 
       <RecentArticles />
       
-      <section className="pricing" id="precos">
+      <section className="pricing" id="precos" aria-labelledby="h2-precos">
         <div className="container">
           <div className="section-head">
             <span className="kicker">Preços</span>
-            <h2 className="h2">Setup único.<br/>Resultados mensais.</h2>
+            <h2 className="h2" id="h2-precos">Setup único.<br/>Resultados mensais.</h2>
             <p className="section-sub" style={{color: 'rgba(255,255,255,.45)'}}>Dois planos, um add-on. Tudo transparente desde o primeiro dia — sem surpresas no segundo ano.</p>
           </div>
           <div className="price-grid">
@@ -299,12 +300,12 @@ export default function Home() {
         </div>
       </section>
       
-      <section className="portfolio" id="trabalhos">
+      <section className="portfolio" id="trabalhos" aria-labelledby="h2-trabalhos">
         <div className="container">
           <div className="port-head">
             <div>
               <span className="kicker">Trabalhos</span>
-              <h2 className="h2">Algumas das clínicas que confiam<br/>no nosso trabalho.</h2>
+              <h2 className="h2" id="h2-trabalhos">Algumas das clínicas que confiam<br/>no nosso trabalho.</h2>
             </div>
             <div className="port-stats">
               <div className="port-stat">
@@ -328,15 +329,15 @@ export default function Home() {
       </section>
 
       {/* ====================== TESTIMONIALS ====================== */}
-      <section className="testi">
+      <section className="testi" aria-labelledby="h2-testemunhos">
         <div className="container">
           <div className="section-head">
             <span className="kicker">Testemunhos</span>
-            <h2 className="h2" style={{color: '#fff'}}>O que as clínicas dizem.</h2>
+            <h2 className="h2" id="h2-testemunhos" style={{color: '#fff'}}>O que as clínicas dizem.</h2>
           </div>
           <div className="testi-grid">
             <figure className="testi-card">
-              <div className="stars" aria-label="5 estrelas">★★★★★</div>
+              <div className="stars" aria-label="5 estrelas"><span aria-hidden="true">★★★★★</span></div>
               <blockquote>"Em menos de uma semana depois do lançamento já tínhamos novas marcações através do site. O design ficou exatamente como eu queria — profissional, elegante e muito rápido."</blockquote>
               <figcaption>
                 <span className="ava ava--a">DF</span>
@@ -348,7 +349,7 @@ export default function Home() {
             </figure>
       
             <figure className="testi-card">
-              <div className="stars" aria-label="5 estrelas">★★★★★</div>
+              <div className="stars" aria-label="5 estrelas"><span aria-hidden="true">★★★★★</span></div>
               <blockquote>"Temos 26 anos de experiência e o site anterior já não nos representava. A Vistoo entregou algo de que nos orgulhamos — e o retorno foi imediato, 4:1 nos primeiros 30 dias."</blockquote>
               <figcaption>
                 <span className="ava ava--b">LA</span>
@@ -360,7 +361,7 @@ export default function Home() {
             </figure>
       
             <figure className="testi-card">
-              <div className="stars" aria-label="5 estrelas">★★★★★</div>
+              <div className="stars" aria-label="5 estrelas"><span aria-hidden="true">★★★★★</span></div>
               <blockquote>"O acompanhamento foi excecional do início ao fim. Em menos de 10 dias tínhamos mais 200% de interações. Profissionalismo e resultado que superou todas as expectativas."</blockquote>
               <figcaption>
                 <span className="ava ava--c">SB</span>
@@ -375,11 +376,11 @@ export default function Home() {
       </section>
       
       <Faq />
-      <section className="contact" id="contacto">
+      <section className="contact" id="contacto" aria-labelledby="h2-contacto">
         <div className="container contact__grid">
           <div className="contact__copy">
             <span className="kicker">Contacto</span>
-            <h2 className="h2" style={{color: '#fff'}}>Pronto para criar o site<br/>da sua clínica de estética?</h2>
+            <h2 className="h2" id="h2-contacto" style={{color: '#fff'}}>Pronto para criar o site<br/>da sua clínica de estética?</h2>
             <p className="section-sub" style={{marginLeft: 0, color: 'rgba(255,255,255,.45)'}}>Respondemos em menos de 24 horas. Sem compromisso, sem comerciais a ligar.</p>
             <ul className="contact__list">
               <li>
@@ -405,8 +406,14 @@ export default function Home() {
       <footer className="footer">
         <div className="container footer__grid">
           <div className="footer__brand">
-            <a href="#" className="brand brand--dark">
-              <img src="/assets/logo.png" alt="Vistoo" className="brand__logo" />
+            <a href="/" className="brand brand--dark">
+              <Image
+                src="/assets/logo.png"
+                alt="Vistoo"
+                width={32}
+                height={32}
+                className="brand__logo"
+              />
               <span className="brand__name">Vistoo</span>
             </a>
             <p className="footer__tag">Criamos websites profissionais para clínicas de estética em Portugal — com SEO local, marcações online e entrega em 14 dias.</p>
@@ -422,15 +429,15 @@ export default function Home() {
             </div>
             <div>
               <p className="footer__col-head">Recursos</p>
-              <a href="#">Blog</a>
-              <a href="#">Guia SEO clínicas</a>
+              <a href="/blog">Blog</a>
+              <a href="#" rel="nofollow">Guia SEO clínicas</a>
               <a href="#faq">FAQ</a>
             </div>
             <div>
               <p className="footer__col-head">Legal</p>
-              <a href="#">Política de privacidade</a>
-              <a href="#">Termos & condições</a>
-              <a href="#">RGPD</a>
+              <a href="#" rel="nofollow">Política de privacidade</a>
+              <a href="#" rel="nofollow">Termos & condições</a>
+              <a href="#" rel="nofollow">RGPD</a>
             </div>
           </div>
         </div>

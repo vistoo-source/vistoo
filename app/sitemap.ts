@@ -9,7 +9,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       url: BASE_URL,
       lastModified: new Date(),
       changeFrequency: "monthly",
-      priority: 1,
+      priority: 1.0,
     },
     {
       url: `${BASE_URL}/blog`,
@@ -23,17 +23,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const supabase = createSupabaseServerClient();
     const { data: articles } = await supabase
       .from("articles")
-      .select("slug, published_at")
+      .select("slug, created_at")
       .eq("status", "published")
-      .order("published_at", { ascending: false });
+      .order("created_at", { ascending: false });
 
     const articlePages: MetadataRoute.Sitemap = (articles ?? []).map(
       (article) => ({
         url: `${BASE_URL}/blog/${article.slug}`,
-        lastModified: article.published_at
-          ? new Date(article.published_at)
-          : new Date(),
-        changeFrequency: "monthly" as const,
+        lastModified: new Date(article.created_at),
+        changeFrequency: "weekly" as const,
         priority: 0.7,
       })
     );

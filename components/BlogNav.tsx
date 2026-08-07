@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function BlogNav() {
@@ -5,9 +6,11 @@ export default function BlogNav() {
     <header className="nav">
       <div className="container nav__inner">
         <Link href="/" className="brand" aria-label="Vistoo">
-          <img
+          <Image
             src="/assets/logo.png"
             alt="Vistoo"
+            width={32}
+            height={32}
             className="brand__logo"
           />
           <span className="brand__name">Vistoo</span>

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef } from "react";
 
 export default function Showcase() {
@@ -212,11 +213,14 @@ export default function Showcase() {
                 </span>
                 <span className="sf__url">danielafernandesbeauty.pt</span>
               </div>
-              <img
-                className="sf__shot"
-                src="/assets/daniela.png"
-                alt="Daniela Fernandes Beauty"
-              />
+              <div className="sf__shot">
+                <Image
+                  src="/assets/daniela.png"
+                  alt="Daniela Fernandes Beauty"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 560px"
+                />
+              </div>
             </a>
             <div className="sf__meta">
               <div className="sf__tags">
@@ -256,11 +260,14 @@ export default function Showcase() {
                 </span>
                 <span className="sf__url">essenceclinic.pt</span>
               </div>
-              <img
-                className="sf__shot"
-                src="/assets/essence.png"
-                alt="Essence Clinic"
-              />
+              <div className="sf__shot">
+                <Image
+                  src="/assets/essence.png"
+                  alt="Essence Clinic"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 560px"
+                />
+              </div>
             </a>
             <div className="sf__meta">
               <div className="sf__tags">
@@ -300,11 +307,14 @@ export default function Showcase() {
                 </span>
                 <span className="sf__url">laserin.pt</span>
               </div>
-              <img
-                className="sf__shot"
-                src="/assets/laserin.png"
-                alt="Laserin"
-              />
+              <div className="sf__shot">
+                <Image
+                  src="/assets/laserin.png"
+                  alt="Laserin"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 560px"
+                />
+              </div>
             </a>
             <div className="sf__meta">
               <div className="sf__tags">
@@ -344,11 +354,14 @@ export default function Showcase() {
                 </span>
                 <span className="sf__url">eduardomassage.pt</span>
               </div>
-              <img
-                className="sf__shot"
-                src="/assets/eduardo.png"
-                alt="Eduardo Massage"
-              />
+              <div className="sf__shot">
+                <Image
+                  src="/assets/eduardo.png"
+                  alt="Eduardo Massage"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 560px"
+                />
+              </div>
             </a>
             <div className="sf__meta">
               <div className="sf__tags">
@@ -388,11 +401,14 @@ export default function Showcase() {
                 </span>
                 <span className="sf__url">isabelrosaestetica.pt</span>
               </div>
-              <img
-                className="sf__shot"
-                src="/assets/isabel.png"
-                alt="Isabel Rosa Estética"
-              />
+              <div className="sf__shot">
+                <Image
+                  src="/assets/isabel.png"
+                  alt="Isabel Rosa Estética"
+                  fill
+                  sizes="(max-width: 900px) 100vw, 560px"
+                />
+              </div>
             </a>
             <div className="sf__meta">
               <div className="sf__tags">

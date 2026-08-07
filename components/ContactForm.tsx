@@ -2,10 +2,6 @@
 
 import { FormEvent, KeyboardEvent, useRef, useState } from "react";
 
-const DISCORD_WEBHOOK =
-  process.env.NEXT_PUBLIC_DISCORD_WEBHOOK ||
-  "https://discord.com/api/webhooks/1424214618930282507/rET1lXh63KIoyUQ9Yz9-Wwrd7aLhwOYLKogpe-6ptHevu1eznnvB3tu7vAO4O5DxSb6b";
-
 const PLANS = [
   { id: "essencial", label: "Essencial", price: "€397 setup + €55/mês" },
   {
@@ -76,38 +72,22 @@ export default function ContactForm() {
     btn.textContent = "A enviar…";
     btn.disabled = true;
 
-    const payload = {
-      embeds: [
-        {
-          title: "🆕 Novo contacto — Vistoo",
-          color: 0x3b6fd4,
-          fields: [
-            { name: "👤 Nome", value: nome || "—", inline: true },
-            { name: "🏥 Clínica", value: clinica || "—", inline: true },
-            { name: "📧 Email", value: email || "—", inline: true },
-            { name: "📞 Telefone", value: tel || "—", inline: true },
-            { name: "📦 Plano", value: selectedPlan || "—", inline: true },
-            {
-              name: "🚀 Add-on SEO com IA",
-              value: addonActive ? "Sim (+€89/mês)" : "Não",
-              inline: true,
-            },
-            { name: "💬 Mensagem", value: msg || "—", inline: false },
-          ],
-          footer: { text: "vistoo.pt" },
-          timestamp: new Date().toISOString(),
-        },
-      ],
-    };
-
     try {
-      const res = await fetch(DISCORD_WEBHOOK, {
+      const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
+        body: JSON.stringify({
+          nome,
+          clinica,
+          email,
+          tel,
+          plano: selectedPlan,
+          addon: addonActive,
+          msg,
+        }),
       });
 
-      if (res.ok || res.status === 204) {
+      if (res.ok) {
         btn.textContent = "Pedido enviado ✓";
         btn.style.background = "#22C55E";
         form.reset();

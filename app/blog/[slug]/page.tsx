@@ -44,15 +44,24 @@ export async function generateMetadata({
     article.title;
 
   return {
-    title: `${article.title} — Vistoo`,
+    title: `${article.title} — Vistoo Blog`,
     description,
     alternates: { canonical: `/blog/${article.slug}` },
     openGraph: {
       title: article.title,
       description,
+      url: `https://vistoo.pt/blog/${article.slug}`,
       type: "article",
       publishedTime: article.published_at,
-      url: `https://vistoo.pt/blog/${article.slug}`,
+      authors: ["Vistoo"],
+      images: ["https://vistoo.pt/assets/og-image.png"],
+      locale: "pt_PT",
+      siteName: "Vistoo",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title,
+      description,
     },
   };
 }

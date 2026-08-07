@@ -1,10 +1,26 @@
 import type { Metadata, Viewport } from "next";
+import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import "./globals.css";
+
+const bricolage = Bricolage_Grotesque({
+  subsets: ["latin"],
+  display: "swap",
+  preload: true,
+  variable: "--font-bricolage",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  display: "swap",
+  preload: true,
+  variable: "--font-dm-sans",
+});
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
+  themeColor: "#1B2B45",
 };
 
 export const metadata: Metadata = {
@@ -25,6 +41,19 @@ export const metadata: Metadata = {
   authors: [{ name: "Vistoo" }],
   metadataBase: new URL("https://vistoo.pt"),
   alternates: { canonical: "/" },
+  category: "Web Design Agency",
+  manifest: "/manifest.json",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
     type: "website",
     url: "https://vistoo.pt/",
@@ -43,12 +72,16 @@ export const metadata: Metadata = {
     images: ["https://vistoo.pt/assets/og-image.png"],
   },
   icons: {
-    icon: "/assets/logo.png",
+    icon: [
+      { url: "/assets/logo.png", sizes: "32x32", type: "image/png" },
+      { url: "/assets/logo.png", sizes: "192x192", type: "image/png" },
+    ],
     apple: "/assets/logo.png",
+    shortcut: "/assets/logo.png",
   },
 };
 
-const localBusinessSchema = {
+const professionalServiceSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Vistoo",
@@ -60,7 +93,11 @@ const localBusinessSchema = {
   telephone: "+351934882249",
   email: "geral@vistoo.pt",
   address: { "@type": "PostalAddress", addressCountry: "PT" },
-  areaServed: "PT",
+  areaServed: "Portugal",
+  serviceArea: {
+    "@type": "Country",
+    name: "Portugal",
+  },
   priceRange: "€€",
   openingHoursSpecification: {
     "@type": "OpeningHoursSpecification",
@@ -80,11 +117,56 @@ const localBusinessSchema = {
     "https://www.instagram.com/vistoo.pt",
     "https://www.linkedin.com/company/vistoo",
   ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Planos Vistoo",
+    itemListElement: [
+      {
+        "@type": "Offer",
+        name: "Plano Essencial",
+        price: "397",
+        priceCurrency: "EUR",
+        itemOffered: {
+          "@type": "Service",
+          name: "Plano Essencial",
+          description:
+            "Site de 5 páginas, SEO técnico local, formulário de contacto, entrega em 14 dias",
+        },
+      },
+      {
+        "@type": "Offer",
+        name: "Plano Crescimento",
+        price: "597",
+        priceCurrency: "EUR",
+        itemOffered: {
+          "@type": "Service",
+          name: "Plano Crescimento",
+          description:
+            "Site completo com marcações online, blog SEO, Google Business Profile, Pixel Meta",
+        },
+      },
+    ],
+  },
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "5",
-    reviewCount: "100",
+    ratingValue: "5.0",
+    reviewCount: "3",
   },
+};
+
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  name: "Vistoo",
+  url: "https://vistoo.pt",
+  telephone: "+351934882249",
+  email: "geral@vistoo.pt",
+  address: {
+    "@type": "PostalAddress",
+    addressCountry: "PT",
+  },
+  priceRange: "€€",
+  openingHours: "Mo-Fr 09:00-18:00",
 };
 
 const serviceSchema = {
@@ -164,17 +246,23 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt-PT">
+    <html
+      lang="pt-PT"
+      className={`${bricolage.variable} ${dmSans.variable}`}
+    >
       <head>
+        {/* Instrument Sans/Serif still loaded via CSS @import for DarkHero */}
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
           href="https://fonts.gstatic.com"
-          crossOrigin=""
+          crossOrigin="anonymous"
         />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
-          rel="stylesheet"
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(professionalServiceSchema),
+          }}
         />
         <script
           type="application/ld+json"
