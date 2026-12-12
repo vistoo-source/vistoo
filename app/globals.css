@@ -520,14 +520,31 @@ h5{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute
   .dark-hero__brand-name{
     font-size:18px;
   }
+  .dark-hero__content-wrap{
+    min-height:100svh;
+    align-items:center;
+    justify-content:center;
+    padding:96px 20px 48px;
+  }
+  .dark-hero__content{
+    gap:24px;
+  }
   .dark-hero__preheadline{
-    display:none;
+    font-size:22px;
   }
   .dark-hero__headline{
-    font-size:60px;
+    font-size:clamp(40px,12vw,54px);
+    line-height:1.05;
+    letter-spacing:-.03em;
   }
   .dark-hero__subheadline{
     font-size:16px;
+    line-height:1.55;
+    max-width:340px;
+  }
+  .dark-hero__actions{
+    width:100%;
+    gap:14px;
   }
 }
 

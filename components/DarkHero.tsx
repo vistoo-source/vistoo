@@ -80,9 +80,9 @@ export default function DarkHero() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.2, duration: 0.6 }}
           >
-            Websites que transformam visitas
+            Websites que geram
             <br />
-            em <span className="dark-hero__headline-serif">marcações</span>.
+            <span className="dark-hero__headline-serif">marcações</span>.
           </motion.h1>
 
           <motion.p
@@ -91,7 +91,7 @@ export default function DarkHero() {
             animate={{ opacity: 0.7 }}
             transition={{ delay: 0.4, duration: 0.6 }}
           >
-            Websites rápidos e elegantes para clínicas de estética, com SEO local, marcações online e WhatsApp — desde 397€, entregues em 14 dias úteis.
+            Websites elegantes para clínicas de estética, com marcações online — desde 397€, em 14 dias úteis.
           </motion.p>
 
           <motion.div
@@ -113,17 +113,6 @@ export default function DarkHero() {
             </a>
           </motion.div>
 
-          <motion.div
-            className="dark-hero__proof"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.8, duration: 0.6 }}
-          >
-            <span><strong>+100</strong> clientes</span>
-            <span><strong>+150%</strong> marcações médias</span>
-            <span><strong>5.0★</strong> avaliação das clientes</span>
-            <span>Sem compromisso</span>
-          </motion.div>
         </div>
       </div>
       </section>
