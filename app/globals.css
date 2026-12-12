@@ -533,7 +533,7 @@ h5{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute
     font-size:22px;
   }
   .dark-hero__headline{
-    font-size:clamp(40px,12vw,54px);
+    font-size:clamp(48px,14vw,64px);
     line-height:1.05;
     letter-spacing:-.03em;
   }
