@@ -392,15 +392,15 @@ h5{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute
 .dark-hero__preheadline{
   margin:0;
   font-family:"Instrument Serif", Georgia, serif;
-  font-size:42px;
+  font-size:clamp(24px,3vw,34px);
   line-height:1.1;
   color:#fff;
 }
 .dark-hero__headline{
   margin:0;
   font-family:var(--font-bricolage), serif;
-  font-size:118px;
-  line-height:.9;
+  font-size:clamp(44px,6.5vw,84px);
+  line-height:1.02;
   letter-spacing:-.05em;
   font-weight:600;
   background:linear-gradient(to bottom,#fff,#fff,#b4c0ff);

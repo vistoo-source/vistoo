@@ -334,8 +334,8 @@ export default function Home() {
         <div className="container">
           <div className="section-head">
             <span className="kicker">Sobre a Vistoo</span>
-            <h2 className="h2" id="h2-sobre">Só fazemos websites para<br/>clínicas de estética.</h2>
-            <p className="section-sub">Não somos uma agência generalista. Trabalhamos exclusivamente com clínicas de estética em Portugal — conhecemos os tratamentos, a forma como as pacientes pesquisam e o que faz uma visita transformar-se numa marcação.</p>
+            <h2 className="h2" id="h2-sobre">Especializados em<br/>clínicas de estética.</h2>
+            <p className="section-sub">A Vistoo dedica-se a um único setor: clínicas de estética em Portugal. Conhecemos os tratamentos, a forma como as pacientes pesquisam e o que faz uma visita transformar-se numa marcação.</p>
           </div>
           <div className="about-grid">
             <article className="about-card">
