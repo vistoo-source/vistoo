@@ -17,6 +17,7 @@ export default function ContactForm() {
   const btnRef = useRef<HTMLButtonElement>(null);
   const [selectedPlan, setSelectedPlan] = useState("Ainda não sei");
   const [addonActive, setAddonActive] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sent" | "error">("idle");
 
   // Transporta o plano/add-on clicado nos preços (data-plan/data-addon)
   // e aceita ?plano=essencial|crescimento&addon=1 em links partilhados.
@@ -109,6 +110,7 @@ export default function ContactForm() {
       });
 
       if (res.ok) {
+        setStatus("sent");
         btn.textContent = "Pedido enviado ✓";
         btn.style.background = "#22C55E";
         form.reset();
@@ -123,6 +125,7 @@ export default function ContactForm() {
         throw new Error("webhook failed");
       }
     } catch {
+      setStatus("error");
       btn.textContent = "Erro — tente de novo";
       btn.style.background = "#EF4444";
       btn.disabled = false;
@@ -255,6 +258,18 @@ export default function ContactForm() {
       <button ref={btnRef} type="submit" className="btn btn--primary btn--full">
         Enviar pedido
       </button>
+      {status === "sent" && (
+        <p className="form__status form__status--ok" role="status">
+          Pedido enviado, obrigado. Respondemos em breve — se preferir, fale
+          connosco já pelo WhatsApp.
+        </p>
+      )}
+      {status === "error" && (
+        <p className="form__status form__status--err" role="alert">
+          Não foi possível enviar. Tente de novo ou fale connosco pelo
+          WhatsApp.
+        </p>
+      )}
       <p className="form__tos">
         Ao enviar, concorda com a nossa{" "}
         <a href="/privacidade">política de privacidade</a>.

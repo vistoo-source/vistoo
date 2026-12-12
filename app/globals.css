@@ -2045,3 +2045,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .form__tos a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 .footer__bottom a:hover{color:#fff}
 .contact__list a:hover{text-decoration:underline;text-underline-offset:3px}
+
+.form__status{margin:14px 0 0;padding:12px 16px;border-radius:12px;font-size:15px;text-align:center}
+.form__status--ok{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0}
+.form__status--err{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
