@@ -1,11 +1,8 @@
-const MESSAGE =
-  "Olá, sou de uma clínica de estética e gostaria de saber mais sobre os websites da Vistoo.";
-
 export default function WhatsAppButton() {
   return (
     <a
       className="whatsapp-float"
-      href={`https://wa.me/351962537808?text=${encodeURIComponent(MESSAGE)}`}
+      href="https://wa.me/351962537808"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Falar com a Vistoo no WhatsApp"

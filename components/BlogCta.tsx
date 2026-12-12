@@ -13,9 +13,9 @@ export default function BlogCta() {
           rel="noopener noreferrer"
           className="btn btn--primary"
         >
-          Agendar chamada grátis de 15 minutos
+          Agendar chamada grátis
         </a>
-        <span className="blog-cta__micro">Sem compromisso</span>
+        <span className="blog-cta__micro">15 minutos · sem compromisso</span>
       </div>
     </section>
   );

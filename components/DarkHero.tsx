@@ -101,7 +101,7 @@ export default function DarkHero() {
             transition={{ delay: 0.6, duration: 0.5 }}
           >
             <a href="https://calendly.com/vistoo-pt/agendar" target="_blank" rel="noopener noreferrer" className="dark-hero__primary-btn">
-              <span>Agendar chamada grátis de 15 min</span>
+              <span>Agendar chamada grátis</span>
               <span className="dark-hero__primary-btn-icon">
                 <ArrowRight size={20} />
               </span>
@@ -112,6 +112,15 @@ export default function DarkHero() {
               <ArrowRight size={18} />
             </a>
           </motion.div>
+
+          <motion.p
+            className="dark-hero__microcopy"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ delay: 0.75, duration: 0.6 }}
+          >
+            15 minutos · sem compromisso
+          </motion.p>
 
         </div>
       </div>
