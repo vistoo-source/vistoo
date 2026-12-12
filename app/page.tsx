@@ -6,7 +6,8 @@ import ScrollReveal from "@/components/ScrollReveal";
 import RecentArticles from "@/components/RecentArticles";
 import DarkHero from "@/components/DarkHero";
 import Footer from "@/components/Footer";
-import { ArrowRight, Crosshair, Rocket, ShieldCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 
 export const revalidate = 3600;
 
@@ -341,19 +342,16 @@ export default function Home() {
           <div className="about-grid">
             <article className="about-card">
               <span className="about-card__num" aria-hidden="true">01</span>
-              <span className="about-card__icon"><Crosshair size={22} /></span>
               <h3>Especialização</h3>
               <p>Estrutura, copy e SEO pensados para tratamentos, marcações e pesquisa local.</p>
             </article>
             <article className="about-card">
               <span className="about-card__num" aria-hidden="true">02</span>
-              <span className="about-card__icon"><Rocket size={22} /></span>
               <h3>Processo fechado em 14 dias</h3>
               <p>Briefing, estratégia, design e lançamento em 14 dias úteis, 100% remoto.</p>
             </article>
             <article className="about-card">
               <span className="about-card__num" aria-hidden="true">03</span>
-              <span className="about-card__icon"><ShieldCheck size={22} /></span>
               <h3>Tudo incluído</h3>
               <p>Domínio, alojamento, segurança, suporte e pequenas alterações tratados por nós.</p>
             </article>
@@ -430,7 +428,7 @@ export default function Home() {
                 <a href="tel:+351934882249">+351 934 882 249</a>
               </li>
               <li>
-                <span className="ci"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm4.52 14.13c-.21.58-.85 1.08-1.42 1.18-.43.07-.86.13-1.29-.04-.36-.11-.76-.26-1.12-.43-2.48-1.07-4.08-3.08-4.23-3.74-.15-.66-.21-1.85.22-2.31.23-.25.48-.31.66-.31h.48c.15.01.36-.06.56.43.21.49.77 1.71.83 1.84.06.12.1.26-.02.43-.12.16-.25.25-.37.4-.12.13-.25.28-.11.53.14.25.63.91 1.38 1.72.94.84 1.74 1.1 1.99 1.23.25.12.4.1.54-.06.14-.17.62-.73.78-.97.16-.25.32-.21.56-.13.23.09 1.45.68 1.7.81.25.13.42.19.48.29.06.11 0 .64-.21 1.18z"/></svg></span>
+                <span className="ci"><WhatsAppIcon size={16} /></span>
                 <a href="https://wa.me/351962537808" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Vistoo">+351 962 537 808</a>
               </li>
               <li>
