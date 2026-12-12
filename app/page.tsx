@@ -5,6 +5,7 @@ import ContactForm from "@/components/ContactForm";
 import ScrollReveal from "@/components/ScrollReveal";
 import RecentArticles from "@/components/RecentArticles";
 import DarkHero from "@/components/DarkHero";
+import Footer from "@/components/Footer";
 
 export const revalidate = 3600;
 
@@ -21,20 +22,16 @@ export default function Home() {
               <div className="logos__track">
                 <span className="logo-mark"><em>Daniela</em> Fernandes</span>
                 <span className="logo-mark"><em>Synthesis</em> Estética</span>
-                <span className="logo-mark"><em>Essence</em> Clinic</span>
                 <span className="logo-mark"><em>Laserin</em></span>
                 <span className="logo-mark"><em>Eduardo</em> de Fátima</span>
                 <span className="logo-mark"><em>Salão</em> Eufrasia</span>
-                <span className="logo-mark"><em>Isabel Rosa</em> Estética</span>
               </div>
               <div className="logos__track" aria-hidden="true">
                 <span className="logo-mark"><em>Daniela</em> Fernandes</span>
                 <span className="logo-mark"><em>Synthesis</em> Estética</span>
-                <span className="logo-mark"><em>Essence</em> Clinic</span>
                 <span className="logo-mark"><em>Laserin</em></span>
                 <span className="logo-mark"><em>Eduardo</em> de Fátima</span>
                 <span className="logo-mark"><em>Salão</em> Eufrasia</span>
-                <span className="logo-mark"><em>Isabel Rosa</em> Estética</span>
               </div>
             </div>
           </div>
@@ -46,7 +43,7 @@ export default function Home() {
           <div className="section-head">
             <span className="kicker">Funcionalidades</span>
             <h2 className="h2" id="h2-features">Tudo o que uma clínica precisa,<br/>num só site.</h2>
-            <p className="section-sub">Componentes pensados para o sector da estética — desde o primeiro clique até à marcação confirmada.</p>
+            <p className="section-sub">Componentes pensados para o setor da estética — desde o primeiro clique até à marcação confirmada.</p>
           </div>
           <div className="feat-bento">
             <article className="feat-card feat-card--large">
@@ -55,7 +52,7 @@ export default function Home() {
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4"/><circle cx="12" cy="14" r="2" fill="currentColor" stroke="none"/></svg>
                 </div>
                 <h3>Marcações online 24/7</h3>
-                <p>Integração com Google Calendar e Doctoralia. As pacientes marcam sem ligar — a recepção foca-se no atendimento.</p>
+                <p>Integração com Google Calendar e Doctoralia. As pacientes marcam sem ligar — a receção foca-se no atendimento.</p>
               </div>
               <div className="feat-mock feat-mock--calendar" aria-hidden="true">
                 <div className="feat-cal">
@@ -89,7 +86,7 @@ export default function Home() {
                 <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M4 19V5l8 6 8-6v14"/><path d="M4 19h16"/></svg>
               </div>
               <h3>Mobile-first, sempre</h3>
-              <p>83% das pacientes pesquisam pelo telemóvel. Cada página é desenhada primeiro para o ecrã pequeno.</p>
+              <p>85% das pacientes pesquisam pelo telemóvel (dados do Google Analytics). Cada página é desenhada primeiro para o ecrã pequeno.</p>
             </article>
 
             <article className="feat-card feat-card--small">
@@ -105,22 +102,22 @@ export default function Home() {
                 <div className="feat-card__icon">
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.7"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
                 </div>
-                <h3>SEO local optimizado</h3>
+                <h3>SEO local otimizado</h3>
                 <p>Estrutura, conteúdo e Google Business Profile preparados para aparecer no topo das pesquisas da sua cidade.</p>
               </div>
               <div className="feat-mock feat-mock--google" aria-hidden="true">
                 <div className="feat-google">
                   <div className="feat-google__bar">
                     <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-                    <span>clínica estética Faro</span>
+                    <span>clínica estética Porto</span>
                   </div>
                   <div className="feat-google__results">
                     <div className="feat-google__result feat-google__result--top">
                       <span className="feat-google__rank">1</span>
                       <div>
-                        <span className="feat-google__title">Clínica Essence — Estética Avançada</span>
-                        <span className="feat-google__url">essenceclinic.pt</span>
-                        <span className="feat-google__stars">★★★★★ 4.9 · Estética · Faro</span>
+                        <span className="feat-google__title">A sua clínica — Estética Avançada</span>
+                        <span className="feat-google__url">asuaclinica.pt</span>
+                        <span className="feat-google__stars">★★★★★ 5.0 · Estética · Porto</span>
                       </div>
                     </div>
                     <div className="feat-google__result">
@@ -177,7 +174,7 @@ export default function Home() {
                   <span className="proc-card__day">Dias <strong>2–4</strong></span>
                 </div>
                 <h3 className="proc-card__title">Estratégia & copy</h3>
-                <p className="proc-card__desc">Definimos arquitectura, palavras-chave e escrevemos os textos. Aprovação antes do design.</p>
+                <p className="proc-card__desc">Definimos arquitetura, palavras-chave e escrevemos os textos. Aprovação antes do design.</p>
                 <span className="proc-card__deliv">
                   <svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M3 8l2.5 2.5L13 5"/></svg>
                   Wireframe + copy
@@ -239,13 +236,13 @@ export default function Home() {
                 <span className="once">setup único</span>
               </div>
               <div className="price-monthly">+ <strong>€55/mês</strong> · obrigatório · mín. 6 meses</div>
-              <p className="price-note">Alojamento, segurança e suporte incluídos</p>
-              <a href="#contacto" className="btn btn--ghost btn--full">Começar com Essencial</a>
+              <p className="price-note">Setup em 2x: 200€ no início + 197€ na entrega · 1.º ano: 1.057€ no total</p>
+              <a href="#contacto" data-plan="essencial" className="btn btn--ghost btn--full">Começar com Essencial</a>
               <ul className="price-list">
                 <li>Site de 5 páginas personalizado</li>
                 <li>Design premium focado em conversão</li>
                 <li>Formulário de contacto + WhatsApp</li>
-                <li>Optimização mobile-first</li>
+                <li>Otimização mobile-first</li>
                 <li>SEO técnico local</li>
                 <li>Domínio + alojamento gerido</li>
                 <li>Entrega em 14 dias úteis</li>
@@ -263,13 +260,13 @@ export default function Home() {
                 <span className="once">setup único</span>
               </div>
               <div className="price-monthly">+ <strong>€55/mês</strong> · obrigatório · mín. 6 meses</div>
-              <p className="price-note">Alojamento, segurança e suporte incluídos</p>
-              <a href="#contacto" className="btn btn--primary btn--full btn--invert">Começar com Crescimento</a>
+              <p className="price-note">Setup em 2x: 300€ no início + 297€ na entrega · 1.º ano: 1.257€ no total</p>
+              <a href="#contacto" data-plan="crescimento" className="btn btn--primary btn--full btn--invert">Começar com Crescimento</a>
               <ul className="price-list">
                 <li>Tudo o que está no Essencial</li>
                 <li>Marcações online integradas</li>
                 <li>Página por cada tratamento</li>
-                <li>Blog optimizado para SEO</li>
+                <li>Blog otimizado para SEO</li>
                 <li>Google Business Profile</li>
                 <li>Pixel Meta + Google Analytics</li>
                 <li>3 meses de suporte prioritário</li>
@@ -286,16 +283,21 @@ export default function Home() {
                 <span className="addon-block__amount">+€89</span>
                 <span className="addon-block__per">/mês</span>
               </div>
-              <p className="addon-block__sub">Compatível com qualquer plano. Cancela quando quiseres.</p>
-              <a href="#contacto" className="btn btn--primary">Adicionar ao meu plano</a>
+              <p className="addon-block__sub">Compatível com qualquer plano. Cancele quando quiser.</p>
+              <a href="#contacto" data-addon="true" className="btn btn--primary">Adicionar ao meu plano</a>
             </div>
             <ul className="addon-block__list">
-              <li>4 artigos de blog por mês optimizados para SEO com IA</li>
+              <li>4 artigos de blog por mês otimizados para SEO com IA</li>
               <li>Optimizações técnicas semanais ao site</li>
               <li>Relatório mensal de performance com dados reais (GA4)</li>
-              <li>Plano de acção para o mês seguinte</li>
+              <li>Plano de ação para o mês seguinte</li>
               <li>Sugestões de conteúdo para redes sociais</li>
             </ul>
+          </div>
+
+          <div className="pricing-terms">
+            <p><strong>Garantia de 7 dias:</strong> se nos 7 dias após a entrega não ficar satisfeita com o site, devolvemos o setup.</p>
+            <p>Depois do mês 6, o plano continua mês a mês e pode cancelar quando quiser, com efeitos no fim do mês em curso. As “pequenas alterações” incluídas cobrem textos, imagens e conteúdos existentes; páginas ou funcionalidades novas são orçamentadas à parte. Se sair, o domínio registado em seu nome e os seus conteúdos acompanham-na.</p>
           </div>
         </div>
       </section>
@@ -313,7 +315,7 @@ export default function Home() {
                 <span className="port-stat__lbl">Clientes satisfeitos</span>
               </div>
               <div className="port-stat">
-                <span className="port-stat__num">+200%</span>
+                <span className="port-stat__num">+150%</span>
                 <span className="port-stat__lbl">Marcações médias</span>
               </div>
               <div className="port-stat">
@@ -325,6 +327,34 @@ export default function Home() {
       
          
           <Showcase />
+        </div>
+      </section>
+
+      <section className="about" id="sobre" aria-labelledby="h2-sobre">
+        <div className="container">
+          <div className="section-head">
+            <span className="kicker">Sobre a Vistoo</span>
+            <h2 className="h2" id="h2-sobre">Só fazemos websites para<br/>clínicas de estética.</h2>
+            <p className="section-sub">Não somos uma agência generalista. Trabalhamos exclusivamente com clínicas de estética em Portugal — conhecemos os tratamentos, a forma como as pacientes pesquisam e o que faz uma visita transformar-se numa marcação.</p>
+          </div>
+          <div className="about-grid">
+            <article className="about-card">
+              <h3>Especialização</h3>
+              <p>Estrutura, copy e SEO pensados para tratamentos, marcações e pesquisa local — não modelos genéricos adaptados à pressa.</p>
+            </article>
+            <article className="about-card">
+              <h3>Processo fechado em 14 dias</h3>
+              <p>Briefing, estratégia, design e lançamento em 14 dias úteis, 100% remoto, com uma ronda de revisões incluída.</p>
+            </article>
+            <article className="about-card">
+              <h3>Tudo incluído</h3>
+              <p>Domínio, alojamento gerido, segurança, suporte e pequenas alterações tratados por nós, para a sua equipa se focar nas pacientes.</p>
+            </article>
+          </div>
+          <p className="about-cta">
+            <a href="https://calendly.com/vistoo-pt/agendar" target="_blank" rel="noopener noreferrer" className="btn btn--primary">Agendar chamada grátis de 15 minutos</a>
+            <span>Sem compromisso</span>
+          </p>
         </div>
       </section>
 
@@ -343,7 +373,7 @@ export default function Home() {
                 <span className="ava ava--a">DF</span>
                 <span>
                   <strong>Daniela Fernandes</strong>
-                  <em>Daniela Fernandes Estética, Sesimbra</em>
+                  <em>Daniela Fernandes Estética, Porto</em>
                 </span>
               </figcaption>
             </figure>
@@ -362,7 +392,7 @@ export default function Home() {
       
             <figure className="testi-card">
               <div className="stars" aria-label="5 estrelas"><span aria-hidden="true">★★★★★</span></div>
-              <blockquote>"O acompanhamento foi excecional do início ao fim. Em menos de 10 dias tínhamos mais 200% de interações. Profissionalismo e resultado que superou todas as expectativas."</blockquote>
+              <blockquote>"O acompanhamento foi excecional do início ao fim. Em menos de 10 dias tínhamos mais 150% de interações. Profissionalismo e resultado que superou todas as expectativas."</blockquote>
               <figcaption>
                 <span className="ava ava--c">SB</span>
                 <span>
@@ -385,15 +415,15 @@ export default function Home() {
             <ul className="contact__list">
               <li>
                 <span className="ci"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-                geral@vistoo.pt
+                <a href="mailto:vistoobusiness@gmail.com">vistoobusiness@gmail.com</a>
               </li>
               <li>
                 <span className="ci"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A14 14 0 013 6a2 2 0 012-2z"/></svg></span>
-                +351 934 882 249
+                <a href="tel:+351962537808">+351 962 537 808</a> (WhatsApp)
               </li>
               <li>
                 <span className="ci"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.7"><path d="M12 22s8-7 8-13a8 8 0 10-16 0c0 6 8 13 8 13z"/><circle cx="12" cy="9" r="2.5"/></svg></span>
-                Portugal · Atendimento remoto
+                Portugal · Atendimento remoto, todos os dias 09:00–20:00
               </li>
             </ul>
           </div>
@@ -402,50 +432,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ====================== FOOTER ====================== */}
-      <footer className="footer">
-        <div className="container footer__grid">
-          <div className="footer__brand">
-            <a href="/" className="brand brand--dark">
-              <Image
-                src="/assets/logo.png"
-                alt="Vistoo"
-                width={32}
-                height={32}
-                className="brand__logo"
-              />
-              <span className="brand__name">Vistoo</span>
-            </a>
-            <p className="footer__tag">Criamos websites profissionais para clínicas de estética em Portugal — com SEO local, marcações online e entrega em 14 dias.</p>
-            <p className="footer__small">Feito em Portugal, com atenção a cada detalhe.</p>
-          </div>
-          <div className="footer__cols">
-            <div>
-              <p className="footer__col-head">Empresa</p>
-              <a href="#trabalhos">Portefólio</a>
-              <a href="#processo">Como trabalhamos</a>
-              <a href="#precos">Planos e preços</a>
-              <a href="#contacto">Falar connosco</a>
-            </div>
-            <div>
-              <p className="footer__col-head">Recursos</p>
-              <a href="/blog">Blog</a>
-              <a href="#" rel="nofollow">Guia SEO clínicas</a>
-              <a href="#faq">FAQ</a>
-            </div>
-            <div>
-              <p className="footer__col-head">Legal</p>
-              <a href="#" rel="nofollow">Política de privacidade</a>
-              <a href="#" rel="nofollow">Termos & condições</a>
-              <a href="#" rel="nofollow">RGPD</a>
-            </div>
-          </div>
-        </div>
-        <div className="container footer__bottom">
-          <span>© 2026 Vistoo. Todos os direitos reservados.</span>
-          <span>geral@vistoo.pt · +351 934 882 249</span>
-        </div>
-      </footer>
+      <Footer />
       <ScrollReveal />
     </>
   );

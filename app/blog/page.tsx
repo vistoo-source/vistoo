@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import BlogNav from "@/components/BlogNav";
+import BlogCta from "@/components/BlogCta";
+import Footer from "@/components/Footer";
 import BlogCard from "@/components/BlogCard";
 import { type Article } from "@/lib/blog";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
@@ -56,6 +58,8 @@ export default async function BlogPage() {
           )}
         </div>
       </main>
+      <BlogCta />
+      <Footer />
     </>
   );
 }

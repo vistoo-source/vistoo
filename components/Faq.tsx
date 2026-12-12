@@ -7,7 +7,7 @@ const faqItems = [
     question:
       "Como criar um site profissional para a minha clínica de estética?",
     answer:
-      "O processo começa com uma reunião de descoberta onde percebemos os seus tratamentos, público e objectivos. A Vistoo trata de tudo — copy, design, desenvolvimento e SEO — e entrega o site pronto a captar pacientes em 14 dias úteis. Não precisa de ter conhecimentos técnicos nem de gerir alojamentos ou domínios: fazemos tudo por si.",
+      "O processo começa com uma reunião de descoberta onde percebemos os seus tratamentos, público e objetivos. A Vistoo trata de tudo — copy, design, desenvolvimento e SEO — e entrega o site pronto a captar pacientes em 14 dias úteis. Não precisa de ter conhecimentos técnicos nem de gerir alojamentos ou domínios: fazemos tudo por si.",
   },
   {
     question: "Quanto tempo demora a entrega do site?",
@@ -22,7 +22,7 @@ const faqItems = [
   {
     question: "Como funciona o modelo de preços?",
     answer:
-      "Existe um setup único (€397 ou €597) que cobre o design, desenvolvimento, copy e SEO. A esse valor acresce uma mensalidade obrigatória de €55/mês que inclui alojamento, segurança, suporte técnico e pequenas atualizações. O compromisso mínimo é de 6 meses — depois fica mês a mês.",
+      "Existe um setup único (€397 no Essencial ou €597 no Crescimento) que cobre design, desenvolvimento, copy e SEO, pagável em duas prestações: 200€ + 197€ ou 300€ + 297€, respetivamente. Acresce uma mensalidade de €55/mês (alojamento, segurança, suporte e pequenas alterações) com compromisso mínimo de 6 meses — depois fica mês a mês e pode cancelar quando quiser. O add-on de SEO com IA custa +€89/mês.",
   },
   {
     question: "Posso editar o site depois de entregue?",
@@ -32,12 +32,12 @@ const faqItems = [
   {
     question: "E se eu não gostar do resultado?",
     answer:
-      "Tem uma ronda de revisões completa incluída e mostramos o protótipo antes de construir. Se mesmo assim não estiver satisfeita, devolvemos o sinal. Nunca aconteceu, mas o compromisso é real.",
+      "Tem uma ronda de revisões completa incluída e mostramos o protótipo antes de construir. Se mesmo assim não estiver satisfeita, devolvemos o valor do setup. O compromisso é real e está nos nossos termos.",
   },
   {
     question: "Fazem manutenção depois do lançamento?",
     answer:
-      "Sim. Os €55/mês já incluem suporte técnico, segurança e pequenas alterações de conteúdo. Para trabalho mais extenso (novo design, funcionalidades extra) orçamentamos à parte. O add-on de SEO + IA está disponível por +€25/mês.",
+      "Sim. Os €55/mês já incluem suporte técnico, segurança e pequenas alterações de conteúdo. Para trabalho mais extenso (novo design, funcionalidades extra) orçamentamos à parte. O add-on de SEO com IA está disponível por +€89/mês e pode ser cancelado quando quiser.",
   },
 ];
 
@@ -75,7 +75,7 @@ export default function Faq() {
           </h2>
           <p className="section-sub">
             Não encontra resposta?{" "}
-            <a href="#contacto">Fale connosco directamente.</a>
+            <a href="#contacto">Fale connosco diretamente.</a>
           </p>
         </div>
         <ul className="acc">

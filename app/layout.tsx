@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import "./globals.css";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -90,8 +91,8 @@ const professionalServiceSchema = {
   image: "https://vistoo.pt/assets/og-image.png",
   description:
     "Agência especializada em criação de websites para clínicas de estética em Portugal.",
-  telephone: "+351934882249",
-  email: "geral@vistoo.pt",
+  telephone: "+351962537808",
+  email: "vistoobusiness@gmail.com",
   address: { "@type": "PostalAddress", addressCountry: "PT" },
   areaServed: "Portugal",
   serviceArea: {
@@ -159,14 +160,14 @@ const localBusinessSchema = {
   "@type": "LocalBusiness",
   name: "Vistoo",
   url: "https://vistoo.pt",
-  telephone: "+351934882249",
-  email: "geral@vistoo.pt",
+  telephone: "+351962537808",
+  email: "vistoobusiness@gmail.com",
   address: {
     "@type": "PostalAddress",
     addressCountry: "PT",
   },
   priceRange: "€€",
-  openingHours: "Mo-Fr 09:00-18:00",
+  openingHours: "Mo-Su 09:00-20:00",
 };
 
 const serviceSchema = {
@@ -279,7 +280,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <WhatsAppButton />
+      </body>
     </html>
   );
 }

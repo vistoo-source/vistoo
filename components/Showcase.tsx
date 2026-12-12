@@ -134,7 +134,7 @@ export default function Showcase() {
           <span className="showcase__index">01</span>
           <div className="showcase__row-body">
             <div className="showcase__title">Daniela Fernandes</div>
-            <span>Sesimbra · Estética facial · 2025</span>
+            <span>Porto · Estética facial · 2025</span>
           </div>
           <span className="showcase__arrow">→</span>
         </li>
@@ -147,8 +147,8 @@ export default function Showcase() {
         >
           <span className="showcase__index">02</span>
           <div className="showcase__row-body">
-            <div className="showcase__title">Essence Clinic</div>
-            <span>Portugal · Medicina estética · 2025</span>
+            <div className="showcase__title">Laserin</div>
+            <span>Portugal · Estética laser · 2024</span>
           </div>
           <span className="showcase__arrow">→</span>
         </li>
@@ -161,36 +161,8 @@ export default function Showcase() {
         >
           <span className="showcase__index">03</span>
           <div className="showcase__row-body">
-            <div className="showcase__title">Laserin</div>
-            <span>Portugal · Estética laser · 2024</span>
-          </div>
-          <span className="showcase__arrow">→</span>
-        </li>
-        <li
-          className="showcase__row"
-          data-i="3"
-          role="tab"
-          tabIndex={0}
-          aria-selected="false"
-        >
-          <span className="showcase__index">04</span>
-          <div className="showcase__row-body">
-            <div className="showcase__title">Eduardo Massage</div>
-            <span>Portugal · Massagens · 2024</span>
-          </div>
-          <span className="showcase__arrow">→</span>
-        </li>
-        <li
-          className="showcase__row"
-          data-i="4"
-          role="tab"
-          tabIndex={0}
-          aria-selected="false"
-        >
-          <span className="showcase__index">05</span>
-          <div className="showcase__row-body">
-            <div className="showcase__title">Isabel Rosa Estética</div>
-            <span>Portugal · Estética premium · 2024</span>
+            <div className="showcase__title">Eduardo de Fátima</div>
+            <span>Funchal, Madeira · Massagens · 2024</span>
           </div>
           <span className="showcase__arrow">→</span>
         </li>
@@ -216,7 +188,7 @@ export default function Showcase() {
               <div className="sf__shot">
                 <Image
                   src="/assets/daniela.png"
-                  alt="Daniela Fernandes Beauty"
+                  alt="Website da Daniela Fernandes Estética, no Porto"
                   fill
                   sizes="(max-width: 900px) 100vw, 560px"
                 />
@@ -230,12 +202,12 @@ export default function Showcase() {
               </div>
               <div className="sf__kpis">
                 <div>
-                  <b>+200%</b>
+                  <b>+150%</b>
                   <span>visitas em 7 dias</span>
                 </div>
                 <div>
-                  <b>#1</b>
-                  <span>&quot;estética sesimbra&quot;</span>
+                  <b>14d</b>
+                  <span>do briefing ao lançamento</span>
                 </div>
                 <div>
                   <b>0.9s</b>
@@ -246,53 +218,6 @@ export default function Showcase() {
           </article>
 
           <article className="sf" data-i="1">
-            <a
-              className="sf__browser"
-              href="https://essenceclinic.pt"
-              target="_blank"
-              rel="noopener"
-            >
-              <div className="sf__bar">
-                <span className="dots">
-                  <i />
-                  <i />
-                  <i />
-                </span>
-                <span className="sf__url">essenceclinic.pt</span>
-              </div>
-              <div className="sf__shot">
-                <Image
-                  src="/assets/essence.png"
-                  alt="Essence Clinic"
-                  fill
-                  sizes="(max-width: 900px) 100vw, 560px"
-                />
-              </div>
-            </a>
-            <div className="sf__meta">
-              <div className="sf__tags">
-                <span className="chip">Design premium</span>
-                <span className="chip">Tratamentos em destaque</span>
-                <span className="chip">Analytics</span>
-              </div>
-              <div className="sf__kpis">
-                <div>
-                  <b>+241%</b>
-                  <span>contactos mensais</span>
-                </div>
-                <div>
-                  <b>14d</b>
-                  <span>do briefing ao live</span>
-                </div>
-                <div>
-                  <b>5.0★</b>
-                  <span>satisfação cliente</span>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article className="sf" data-i="2">
             <a
               className="sf__browser"
               href="https://laserin.pt"
@@ -310,7 +235,7 @@ export default function Showcase() {
               <div className="sf__shot">
                 <Image
                   src="/assets/laserin.png"
-                  alt="Laserin"
+                  alt="Website da Laserin, clínica de estética laser"
                   fill
                   sizes="(max-width: 900px) 100vw, 560px"
                 />
@@ -339,7 +264,7 @@ export default function Showcase() {
             </div>
           </article>
 
-          <article className="sf" data-i="3">
+          <article className="sf" data-i="2">
             <a
               className="sf__browser"
               href="https://eduardomassage.pt"
@@ -357,7 +282,7 @@ export default function Showcase() {
               <div className="sf__shot">
                 <Image
                   src="/assets/eduardo.png"
-                  alt="Eduardo Massage"
+                  alt="Website do Eduardo de Fátima, no Funchal, Madeira"
                   fill
                   sizes="(max-width: 900px) 100vw, 560px"
                 />
@@ -386,60 +311,12 @@ export default function Showcase() {
             </div>
           </article>
 
-          <article className="sf" data-i="4">
-            <a
-              className="sf__browser"
-              href="https://isabelrosaestetica.pt"
-              target="_blank"
-              rel="noopener"
-            >
-              <div className="sf__bar">
-                <span className="dots">
-                  <i />
-                  <i />
-                  <i />
-                </span>
-                <span className="sf__url">isabelrosaestetica.pt</span>
-              </div>
-              <div className="sf__shot">
-                <Image
-                  src="/assets/isabel.png"
-                  alt="Isabel Rosa Estética"
-                  fill
-                  sizes="(max-width: 900px) 100vw, 560px"
-                />
-              </div>
-            </a>
-            <div className="sf__meta">
-              <div className="sf__tags">
-                <span className="chip">Design elegante</span>
-                <span className="chip">SEO técnico</span>
-                <span className="chip">Consultas online</span>
-              </div>
-              <div className="sf__kpis">
-                <div>
-                  <b>+150%</b>
-                  <span>consultas online</span>
-                </div>
-                <div>
-                  <b>Top 3</b>
-                  <span>Google local</span>
-                </div>
-                <div>
-                  <b>96</b>
-                  <span>PageSpeed Score</span>
-                </div>
-              </div>
-            </div>
-          </article>
         </div>
 
         <div className="showcase__nav" aria-hidden="true">
           <span className="dot-pager is-active" data-i="0" />
           <span className="dot-pager" data-i="1" />
           <span className="dot-pager" data-i="2" />
-          <span className="dot-pager" data-i="3" />
-          <span className="dot-pager" data-i="4" />
         </div>
       </div>
     </div>

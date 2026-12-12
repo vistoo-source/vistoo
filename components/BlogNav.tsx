@@ -8,7 +8,7 @@ export default function BlogNav() {
         <Link href="/" className="brand" aria-label="Vistoo">
           <Image
             src="/assets/logo.png"
-            alt="Vistoo"
+            alt="Logótipo da Vistoo"
             width={32}
             height={32}
             className="brand__logo"
@@ -16,15 +16,20 @@ export default function BlogNav() {
           <span className="brand__name">Vistoo</span>
         </Link>
         <nav className="nav__links" aria-label="Principal">
-          <Link href="/#funcionalidades">Funcionalidades</Link>
-          <Link href="/#processo">Processo</Link>
-          <Link href="/#precos">Preços</Link>
+          <Link href="/#funcionalidades">Serviços</Link>
+          <Link href="/#trabalhos">Casos de sucesso</Link>
           <Link href="/blog">Blog</Link>
+          <Link href="/#precos">Preços</Link>
         </nav>
         <div className="nav__cta">
-          <Link href="/#contacto" className="btn btn--primary btn--sm">
-            Pedir orçamento
-          </Link>
+          <a
+            href="https://calendly.com/vistoo-pt/agendar"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn--primary btn--sm"
+          >
+            Agendar chamada grátis
+          </a>
         </div>
       </div>
     </header>

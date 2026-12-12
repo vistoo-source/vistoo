@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import BlogNav from "@/components/BlogNav";
+import BlogCta from "@/components/BlogCta";
+import Footer from "@/components/Footer";
 import { formatArticleDate, stripFirstHeading, type Article } from "@/lib/blog";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 
@@ -99,6 +101,8 @@ export default async function ArticlePage({ params }: PageProps) {
           )}
         </div>
       </main>
+      <BlogCta />
+      <Footer />
     </>
   );
 }

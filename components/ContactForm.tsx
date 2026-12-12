@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, KeyboardEvent, useRef, useState } from "react";
+import { FormEvent, KeyboardEvent, useEffect, useRef, useState } from "react";
 
 const PLANS = [
   { id: "essencial", label: "Essencial", price: "€397 setup + €55/mês" },
@@ -15,10 +15,31 @@ const PLANS = [
 export default function ContactForm() {
   const formRef = useRef<HTMLFormElement>(null);
   const btnRef = useRef<HTMLButtonElement>(null);
-  const [selectedPlan, setSelectedPlan] = useState(
-    "Crescimento — €597 setup + €55/mês"
-  );
+  const [selectedPlan, setSelectedPlan] = useState("Ainda não sei");
   const [addonActive, setAddonActive] = useState(false);
+
+  // Transporta o plano/add-on clicado nos preços (data-plan/data-addon)
+  // e aceita ?plano=essencial|crescimento&addon=1 em links partilhados.
+  useEffect(() => {
+    const applyPlan = (id: string | null) => {
+      const plan = PLANS.find((pl) => pl.id === id);
+      if (plan) setSelectedPlan(`${plan.label} — ${plan.price}`);
+    };
+    const params = new URLSearchParams(window.location.search);
+    applyPlan(params.get("plano"));
+    if (params.get("addon") === "1") setAddonActive(true);
+
+    const onClick = (e: MouseEvent) => {
+      const target = (e.target as HTMLElement).closest<HTMLElement>(
+        "[data-plan],[data-addon]"
+      );
+      if (!target) return;
+      applyPlan(target.dataset.plan ?? null);
+      if (target.dataset.addon) setAddonActive(true);
+    };
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
 
   const handleTelInput = (e: React.FormEvent<HTMLInputElement>) => {
     const input = e.currentTarget;
@@ -91,7 +112,7 @@ export default function ContactForm() {
         btn.textContent = "Pedido enviado ✓";
         btn.style.background = "#22C55E";
         form.reset();
-        setSelectedPlan("Crescimento — €597 setup + €55/mês");
+        setSelectedPlan("Ainda não sei");
         setAddonActive(false);
         setTimeout(() => {
           btn.textContent = "Enviar pedido";
@@ -211,7 +232,7 @@ export default function ContactForm() {
             Add-on Crescimento SEO com IA
           </span>
           <span className="addon-toggle__sub">
-            +€89/mês · cancela quando quiseres
+            +€89/mês · cancele quando quiser
           </span>
         </div>
         <div
@@ -223,7 +244,7 @@ export default function ContactForm() {
       </button>
 
       <div className="field">
-        <label htmlFor="msg">Conte-nos sobre o projecto</label>
+        <label htmlFor="msg">Conte-nos sobre o projeto</label>
         <textarea
           id="msg"
           name="msg"
@@ -235,7 +256,8 @@ export default function ContactForm() {
         Enviar pedido
       </button>
       <p className="form__tos">
-        Ao enviar, concorda com a nossa política de privacidade.
+        Ao enviar, concorda com a nossa{" "}
+        <a href="/privacidade">política de privacidade</a>.
       </p>
     </form>
   );
