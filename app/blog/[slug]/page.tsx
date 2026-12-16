@@ -11,7 +11,8 @@ type PageProps = {
   params: Promise<{ slug: string }>;
 };
 
-export const revalidate = 60;
+// Sempre fresco: artigo publicado aparece de imediato, sem depender de visitas para regenerar cache.
+export const dynamic = "force-dynamic";
 
 async function getArticle(slug: string): Promise<Article | null> {
   const supabase = createSupabaseServerClient();

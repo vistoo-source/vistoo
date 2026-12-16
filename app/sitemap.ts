@@ -3,6 +3,9 @@ import { createSupabaseServerClient } from "@/lib/supabase/server";
 
 const BASE_URL = "https://vistoo.pt";
 
+// Sempre fresco: artigos novos entram no sitemap logo após publicação.
+export const dynamic = "force-dynamic";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages: MetadataRoute.Sitemap = [
     {
@@ -35,14 +38,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const supabase = createSupabaseServerClient();
     const { data: articles } = await supabase
       .from("articles")
-      .select("slug, created_at")
+      .select("slug, published_at")
       .eq("status", "published")
-      .order("created_at", { ascending: false });
+      .order("published_at", { ascending: false });
 
     const articlePages: MetadataRoute.Sitemap = (articles ?? []).map(
       (article) => ({
         url: `${BASE_URL}/blog/${article.slug}`,
-        lastModified: new Date(article.created_at),
+        lastModified: new Date(article.published_at),
         changeFrequency: "weekly" as const,
         priority: 0.7,
       })

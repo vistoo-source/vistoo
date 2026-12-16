@@ -13,7 +13,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog" },
 };
 
-export const revalidate = 60;
+// Sempre fresco: artigo publicado aparece de imediato, sem depender de visitas para regenerar cache.
+export const dynamic = "force-dynamic";
 
 async function getArticles(): Promise<Article[]> {
   const supabase = createSupabaseServerClient();
